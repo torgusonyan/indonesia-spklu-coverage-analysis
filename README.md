@@ -17,7 +17,7 @@ per capita and per unit of economic output, and where spatial "charging deserts"
 
 ---
 
-## Problem statement
+## Problem Statement
 
 Through Presidential Regulation No. 55/2019, Indonesia targets 15 million EVs on the road by 2030.
 Reaching that depends on public charging infrastructure that is not only large enough but
@@ -28,7 +28,7 @@ This project builds an objective, data-driven picture of SPKLU coverage inequali
 Indonesian provinces to support infrastructure planning by PT PLN and the Ministry of
 Transportation.
 
-## Key questions
+## Key Questions
 
 1. **Operator market share** — how stations split between PT PLN, independent private CPOs,
    automaker/dealership networks, and others.
@@ -39,7 +39,7 @@ Transportation.
 5. **Descriptive statistics** — distribution of installed power and inter-station distance.
 6. **Java vs. non-Java inequality** — inferential tests on power *and* distance, with effect size.
 
-## Key findings
+## Key Findings
 
 - **PT PLN dominates** the network with **65.5%** of stations (1,607 of 2,454); independent CPOs
   hold 19.2% and automaker/dealership networks 14.3%.
@@ -82,7 +82,7 @@ for full column definitions.
 5. **Export** — write `spklu_curated.csv` (with derived `deserted` and `java` flags) for the
    Tableau dashboard.
 
-## Repository structure
+## Repository Structure
 
 ```
 .
